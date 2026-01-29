@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+main {
+    padding: 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+section {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1.5rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+button {
+    padding: 0.75rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#knew-it {
+    background-color: #28a745; /* Green for success */
+}
+
+#knew-it:hover {
+    background-color: #218838;
+}
+
+#didnt-know {
+    background-color: #dc3545; /* Red for failure */
+    margin-left: 1rem;
+}
+
+#didnt-know:hover {
+    background-color: #c82333;
+}
+
+#word-display {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+#current-word {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+#review-status {
+    margin-top: 1rem;
+    font-style: italic;
+    color: #666;
+}

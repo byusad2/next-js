@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vocabulary Builder</title>
+    <link rel="stylesheet" href="voc.css">
+</head>
+<body>
+    <header>
+        <h1>Vocabulary Builder</h1>
+    </header>
+    <main>
+        <section id="add-word">
+            <h2>Add New Word</h2>
+            <form id="word-form">
+                <input type="text" id="word-input" placeholder="Enter a word" required>
+                <input type="text" id="definition-input" placeholder="Enter the definition" required>
+                <button type="submit">Add Word</button>
+            </form>
+        </section>
+
+        <section id="review-section" style="display: none;">
+            <h2>Review Session</h2>
+            <div id="word-display">
+                <p id="current-word"></p>
+                <p id="current-definition" style="display: none;">Definition: <span id="definition-text"></span></p>
+                <button id="knew-it">I Knew It</button>
+                <button id="didnt-know">I Didn't Know It</button>
+            </div>
+            <p id="review-status"></p>
+        </section>
+
+        <button id="start-review">Start Review</button>
+    </main>
+    <script src="voc.js"></script>
+</body>
+</html>

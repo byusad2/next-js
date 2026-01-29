@@ -1,0 +1,38 @@
+body{
+    background-color: white;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+h1{
+    color: rgb(133, 226, 27);
+    font-size: 50px;
+    margin-top: 100px;
+    text-shadow: 2px 2px 4px #ede7e7;
+    font-style:oblique;
+    text-align: center;
+}
+
+#fightButton{
+    padding: 10px 20px;
+    font-size: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #50d050;
+    color: white;
+    box-shadow: 2px 2px 4px #d7d3d3;
+    display: block;
+    margin-left: 600px;
+    font-style: oblique;
+}
+#stage{
+    width: 600px;
+    height: 400px;
+   
+    margin: 20px auto;
+    position: relative;
+    background-color: white;
+    overflow: hidden;
+}
